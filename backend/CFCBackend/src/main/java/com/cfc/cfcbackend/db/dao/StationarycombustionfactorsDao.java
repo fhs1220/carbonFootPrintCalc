@@ -9,9 +9,7 @@ public interface StationarycombustionfactorsDao {
 
     int insertSelective(Stationarycombustionfactors record);
 
-    Stationarycombustionfactors selectByPrimaryKey(Integer id);
-
-    Stationarycombustionfactors selectByFactorName(String factorName);
+    Stationarycombustionfactors selectByPrimaryKey(String fuelType);
 
     int updateByPrimaryKeySelective(Stationarycombustionfactors record);
 
