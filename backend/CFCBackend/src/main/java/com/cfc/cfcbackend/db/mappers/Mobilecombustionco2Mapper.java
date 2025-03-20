@@ -11,6 +11,8 @@ public interface Mobilecombustionco2Mapper {
 
     Mobilecombustionco2 selectByPrimaryKey(Integer id);
 
+    Mobilecombustionco2 selectByFuelType(String fuel_type);
+
     int updateByPrimaryKeySelective(Mobilecombustionco2 record);
 
     int updateByPrimaryKey(Mobilecombustionco2 record);
