@@ -7,7 +7,9 @@ import { useNavigate } from "react-router-dom";
 const RefrigerationAC: React.FC = () => {
   const navigate = useNavigate();
   const { isDarkMode } = useTheme();
-
+  const handleNext = () => {
+    
+  };
   const handlePrevious = () => {
     navigate("/stationary-combustion");
   };
@@ -33,6 +35,12 @@ const RefrigerationAC: React.FC = () => {
               className="px-6 py-3 bg-gray-500 text-white rounded-lg hover:bg-gray-600 transition-colors duration-200 shadow-lg"
             >
               Previous
+            </button>
+            <button
+              onClick={handleNext}
+              className="px-6 py-3 bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors duration-200 shadow-lg"
+            >
+              Next
             </button>
           </div>
         </main>
