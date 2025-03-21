@@ -1,19 +1,19 @@
 package com.cfc.cfcbackend.db.dao;
 
-import com.cfc.cfcbackend.db.po.Nonroadch4n2o;
+import com.cfc.cfcbackend.db.po.NonRoadCH4N2O;
 
 public interface NonRoadCH4N2ODao {
     int deleteByPrimaryKey(Integer id);
 
-    int insert(Nonroadch4n2o record);
+    int insert(NonRoadCH4N2O record);
 
-    int insertSelective(Nonroadch4n2o record);
+    int insertSelective(NonRoadCH4N2O record);
 
-    Nonroadch4n2o selectByPrimaryKey(Integer id);
+    NonRoadCH4N2O selectByPrimaryKey(Integer id);
 
-    Nonroadch4n2o selectByTypeNFuel(String vehicleType, String fuelType);
+    NonRoadCH4N2O selectByTypeNFuel(String vehicleType, String fuelType);
 
-    int updateByPrimaryKeySelective(Nonroadch4n2o record);
+    int updateByPrimaryKeySelective(NonRoadCH4N2O record);
 
-    int updateByPrimaryKey(Nonroadch4n2o record);
+    int updateByPrimaryKey(NonRoadCH4N2O record);
 }

@@ -1,19 +1,19 @@
 package com.cfc.cfcbackend.db.dao;
 
-import com.cfc.cfcbackend.db.po.Stationarycombustionfactors;
+import com.cfc.cfcbackend.db.po.StationaryCombustionFactors;
 
 public interface StationaryCombustionFactorsDao {
     int deleteByPrimaryKey(Integer id);
 
-    int insert(Stationarycombustionfactors record);
+    int insert(StationaryCombustionFactors record);
 
-    int insertSelective(Stationarycombustionfactors record);
+    int insertSelective(StationaryCombustionFactors record);
 
-    Stationarycombustionfactors selectByPrimaryKey(int id);
+    StationaryCombustionFactors selectByPrimaryKey(int id);
 
-    Stationarycombustionfactors selectByFuelType(String fuelType);
+    StationaryCombustionFactors selectByFuelType(String fuelType);
 
-    int updateByPrimaryKeySelective(Stationarycombustionfactors record);
+    int updateByPrimaryKeySelective(StationaryCombustionFactors record);
 
-    int updateByPrimaryKey(Stationarycombustionfactors record);
+    int updateByPrimaryKey(StationaryCombustionFactors record);
 }

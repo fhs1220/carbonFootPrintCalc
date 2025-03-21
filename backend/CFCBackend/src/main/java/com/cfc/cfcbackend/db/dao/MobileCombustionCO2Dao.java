@@ -1,19 +1,19 @@
 package com.cfc.cfcbackend.db.dao;
 
-import com.cfc.cfcbackend.db.po.Mobilecombustionco2;
+import com.cfc.cfcbackend.db.po.MobileCombustionCO2;
 
 public interface MobileCombustionCO2Dao {
     int deleteByPrimaryKey(Integer id);
 
-    int insert(Mobilecombustionco2 record);
+    int insert(MobileCombustionCO2 record);
 
-    int insertSelective(Mobilecombustionco2 record);
+    int insertSelective(MobileCombustionCO2 record);
 
-    Mobilecombustionco2 selectByPrimaryKey(Integer id);
+    MobileCombustionCO2 selectByPrimaryKey(Integer id);
 
-    Mobilecombustionco2 selectByFuelType(String fuelType);
+    MobileCombustionCO2 selectByFuelType(String fuelType);
 
-    int updateByPrimaryKeySelective(Mobilecombustionco2 record);
+    int updateByPrimaryKeySelective(MobileCombustionCO2 record);
 
-    int updateByPrimaryKey(Mobilecombustionco2 record);
+    int updateByPrimaryKey(MobileCombustionCO2 record);
 }
