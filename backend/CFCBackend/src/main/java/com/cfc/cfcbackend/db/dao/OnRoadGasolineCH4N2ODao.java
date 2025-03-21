@@ -1,19 +1,19 @@
 package com.cfc.cfcbackend.db.dao;
 
-import com.cfc.cfcbackend.db.po.Onroadgasolinech4n2o;
+import com.cfc.cfcbackend.db.po.OnRoadGasolineCH4N2O;
 
 public interface OnRoadGasolineCH4N2ODao {
     int deleteByPrimaryKey(Integer id);
 
-    int insert(Onroadgasolinech4n2o record);
+    int insert(OnRoadGasolineCH4N2O record);
 
-    int insertSelective(Onroadgasolinech4n2o record);
+    int insertSelective(OnRoadGasolineCH4N2O record);
 
-    Onroadgasolinech4n2o selectByPrimaryKey(Integer id);
+    OnRoadGasolineCH4N2O selectByPrimaryKey(Integer id);
 
-    Onroadgasolinech4n2o selectByTypeNYear(String vehicleType, String modelYear);
+    OnRoadGasolineCH4N2O selectByTypeNYear(String vehicleType, String modelYear);
 
-    int updateByPrimaryKeySelective(Onroadgasolinech4n2o record);
+    int updateByPrimaryKeySelective(OnRoadGasolineCH4N2O record);
 
-    int updateByPrimaryKey(Onroadgasolinech4n2o record);
+    int updateByPrimaryKey(OnRoadGasolineCH4N2O record);
 }

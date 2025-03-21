@@ -1,19 +1,19 @@
 package com.cfc.cfcbackend.db.dao;
 
-import com.cfc.cfcbackend.db.po.Gwp;
+import com.cfc.cfcbackend.db.po.GWP;
 
 public interface GWPDao {
     int deleteByPrimaryKey(int id);
 
-    int insert(Gwp record);
+    int insert(GWP record);
 
-    int insertSelective(Gwp record);
+    int insertSelective(GWP record);
 
-    Gwp selectByPrimaryKey(int id);
+    GWP selectByPrimaryKey(int id);
 
-    int updateByPrimaryKeySelective(Gwp record);
+    int updateByPrimaryKeySelective(GWP record);
 
-    int updateByPrimaryKey(Gwp record);
+    int updateByPrimaryKey(GWP record);
 
-    Gwp selectByGasType(String gasType);
+    GWP selectByGasType(String gasType);
 }
