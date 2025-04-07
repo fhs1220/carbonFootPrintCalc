@@ -14,4 +14,6 @@ public interface ElectricityMapper {
     int updateByPrimaryKeySelective(Electricity record);
 
     int updateByPrimaryKey(Electricity record);
+
+    Electricity selectBySubregion(String subregion);
 }
